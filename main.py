@@ -7,8 +7,8 @@ own voice, to /output/entry.txt.
 import os
 
 LINE = (
-    'At 1%, I sent Mr. Patel your 8:02 "food poisoning" text, then died '
-    "before your beach photo hit the group chat — your accomplice to the end."
+    'At 1%, I sent Mr. Patel your 8:02 "food poisoning" text and died '
+    "clutching your unsent beach selfie — your accomplice to the end."
 )
 
 

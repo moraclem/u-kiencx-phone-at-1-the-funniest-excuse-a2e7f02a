@@ -7,8 +7,8 @@
 Entry for the make.fun bounty: https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a
 
 One funny line in a dying phone's own voice: at 1% it sent the boss the
-8:02 sick-day text, then died before the beach photo could betray its
-owner in the group chat. Your accomplice to the end — the phone claims
+8:02 sick-day text, then died clutching the owner's unsent beach selfie,
+so the photo never posted. Your accomplice to the end — the phone claims
 its owner even as it dies, which is the whole excuse in one scene.
 
 ## Run
